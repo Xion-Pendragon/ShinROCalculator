@@ -1,0 +1,10 @@
+ShinsROCalculator/
+├─ config.xml
+├─ www/
+│  ├─ index.html
+│  ├─ css/
+│  ├─ js/
+│  └─ images/
+└─ .github/
+   └─ workflows/
+       └─ android.yml
